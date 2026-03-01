@@ -13,6 +13,8 @@ Download it and change the binary to the version number and upload it into a new
 alui.mpackage
 alui_1.2.3.mpackage
 
+Github will add a .zip ending to it, rename it to remove that extension.
+
 https://github.com/Accursed-Lands-MUD/AL-GUI-for-Mudlet/releases/new
 
 Once published with the version tag, grab the mpackage location for the mud code:
