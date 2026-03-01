@@ -22,3 +22,9 @@ https://github.com/Accursed-Lands-MUD/AL-GUI-for-Mudlet/releases/download/v1.2.3
 
 Follow the guide here to make it live in the mud:
 - https://github.com/Amirani-al/Accursedlands-LIB/wiki/Mudlet-release-integration
+
+Once those files are updated, logging in should present:
+
+
+[ INFO ]  - Downloading and installing package 'alui_123' (url='https://github.com/Accursed-Lands-
+MUD/AL-GUI-for-Mudlet/releases/download/v1.2.3/alui_1.2.3.mpackage').
