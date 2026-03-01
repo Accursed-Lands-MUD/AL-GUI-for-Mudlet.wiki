@@ -9,11 +9,9 @@ Leverages
 Build action creates an mpackage file
 https://github.com/Accursed-Lands-MUD/AL-GUI-for-Mudlet/actions/runs/22547101343
 
-Download it and change the binary to the version number and upload it into a new release:
+Download it, extract the zip file and change the binary to the version number and upload it into a new release:
 alui.mpackage
 alui_1.2.3.mpackage
-
-Github will add a .zip ending to it, rename it to remove that extension.
 
 https://github.com/Accursed-Lands-MUD/AL-GUI-for-Mudlet/releases/new
 
